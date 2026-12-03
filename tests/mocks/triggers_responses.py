@@ -73,3 +73,40 @@ create_response = {
         "in.c-prod.watched-5"
     ]
 }
+
+detail_response_with_authority_record = {
+    "id": "4",
+    "runWithTokenId": None,
+    "authorityRecordId": "authority-record-200",
+    "component": "orchestration",
+    "configurationId": "config-200",
+    "lastRun": None,
+    "coolDownPeriodMinutes": 15,
+    "creatorToken": {
+        "id": 1,
+        "description": "dev@keboola.com"
+    },
+    "tables": [
+        {
+            "tableId": "in.c-test.watched-2"
+        }
+    ]
+}
+
+create_response_with_authority_record = {
+    "id": "4",
+    "runWithTokenId": None,
+    "authorityRecordId": "authority-record-200",
+    "component": "orchestration",
+    "configurationId": "config-200",
+    "coolDownPeriodMinutes": 15,
+    "creatorToken": {
+        "id": 1,
+        "description": "dev@keboola.com"
+    },
+    "tables": [
+        {
+            "tableId": "in.c-test.watched-2"
+        }
+    ]
+}
